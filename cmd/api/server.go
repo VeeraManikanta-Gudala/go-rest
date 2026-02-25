@@ -16,7 +16,7 @@ type user struct {
 	City string `json:"city"`
 }
 
-func main() {
+func server() {
 	port := ":3001"
 
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
